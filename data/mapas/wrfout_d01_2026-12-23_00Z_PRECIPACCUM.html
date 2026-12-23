@@ -183,42 +183,42 @@ input[type=range].anim-slider {
 </style>
 
 <div class="animation">
-  <img id="_anim_img4704610f61224dcea1fb8932bab0aa2c">
+  <img id="_anim_imgf2d393c7403841f7acb166f1e4a47863">
   <div class="anim-controls">
-    <input id="_anim_slider4704610f61224dcea1fb8932bab0aa2c" type="range" class="anim-slider"
+    <input id="_anim_sliderf2d393c7403841f7acb166f1e4a47863" type="range" class="anim-slider"
            name="points" min="0" max="1" step="1" value="0"
-           oninput="anim4704610f61224dcea1fb8932bab0aa2c.set_frame(parseInt(this.value));">
+           oninput="animf2d393c7403841f7acb166f1e4a47863.set_frame(parseInt(this.value));">
     <div class="anim-buttons">
-      <button title="Decrease speed" aria-label="Decrease speed" onclick="anim4704610f61224dcea1fb8932bab0aa2c.slower()">
+      <button title="Decrease speed" aria-label="Decrease speed" onclick="animf2d393c7403841f7acb166f1e4a47863.slower()">
           <i class="fa fa-minus"></i></button>
-      <button title="First frame" aria-label="First frame" onclick="anim4704610f61224dcea1fb8932bab0aa2c.first_frame()">
+      <button title="First frame" aria-label="First frame" onclick="animf2d393c7403841f7acb166f1e4a47863.first_frame()">
         <i class="fa fa-fast-backward"></i></button>
-      <button title="Previous frame" aria-label="Previous frame" onclick="anim4704610f61224dcea1fb8932bab0aa2c.previous_frame()">
+      <button title="Previous frame" aria-label="Previous frame" onclick="animf2d393c7403841f7acb166f1e4a47863.previous_frame()">
           <i class="fa fa-step-backward"></i></button>
-      <button title="Play backwards" aria-label="Play backwards" onclick="anim4704610f61224dcea1fb8932bab0aa2c.reverse_animation()">
+      <button title="Play backwards" aria-label="Play backwards" onclick="animf2d393c7403841f7acb166f1e4a47863.reverse_animation()">
           <i class="fa fa-play fa-flip-horizontal"></i></button>
-      <button title="Pause" aria-label="Pause" onclick="anim4704610f61224dcea1fb8932bab0aa2c.pause_animation()">
+      <button title="Pause" aria-label="Pause" onclick="animf2d393c7403841f7acb166f1e4a47863.pause_animation()">
           <i class="fa fa-pause"></i></button>
-      <button title="Play" aria-label="Play" onclick="anim4704610f61224dcea1fb8932bab0aa2c.play_animation()">
+      <button title="Play" aria-label="Play" onclick="animf2d393c7403841f7acb166f1e4a47863.play_animation()">
           <i class="fa fa-play"></i></button>
-      <button title="Next frame" aria-label="Next frame" onclick="anim4704610f61224dcea1fb8932bab0aa2c.next_frame()">
+      <button title="Next frame" aria-label="Next frame" onclick="animf2d393c7403841f7acb166f1e4a47863.next_frame()">
           <i class="fa fa-step-forward"></i></button>
-      <button title="Last frame" aria-label="Last frame" onclick="anim4704610f61224dcea1fb8932bab0aa2c.last_frame()">
+      <button title="Last frame" aria-label="Last frame" onclick="animf2d393c7403841f7acb166f1e4a47863.last_frame()">
           <i class="fa fa-fast-forward"></i></button>
-      <button title="Increase speed" aria-label="Increase speed" onclick="anim4704610f61224dcea1fb8932bab0aa2c.faster()">
+      <button title="Increase speed" aria-label="Increase speed" onclick="animf2d393c7403841f7acb166f1e4a47863.faster()">
           <i class="fa fa-plus"></i></button>
     </div>
-    <form title="Repetition mode" aria-label="Repetition mode" action="#n" name="_anim_loop_select4704610f61224dcea1fb8932bab0aa2c"
+    <form title="Repetition mode" aria-label="Repetition mode" action="#n" name="_anim_loop_selectf2d393c7403841f7acb166f1e4a47863"
           class="anim-state">
-      <input type="radio" name="state" value="once" id="_anim_radio1_4704610f61224dcea1fb8932bab0aa2c"
+      <input type="radio" name="state" value="once" id="_anim_radio1_f2d393c7403841f7acb166f1e4a47863"
              >
-      <label for="_anim_radio1_4704610f61224dcea1fb8932bab0aa2c">Once</label>
-      <input type="radio" name="state" value="loop" id="_anim_radio2_4704610f61224dcea1fb8932bab0aa2c"
+      <label for="_anim_radio1_f2d393c7403841f7acb166f1e4a47863">Once</label>
+      <input type="radio" name="state" value="loop" id="_anim_radio2_f2d393c7403841f7acb166f1e4a47863"
              checked>
-      <label for="_anim_radio2_4704610f61224dcea1fb8932bab0aa2c">Loop</label>
-      <input type="radio" name="state" value="reflect" id="_anim_radio3_4704610f61224dcea1fb8932bab0aa2c"
+      <label for="_anim_radio2_f2d393c7403841f7acb166f1e4a47863">Loop</label>
+      <input type="radio" name="state" value="reflect" id="_anim_radio3_f2d393c7403841f7acb166f1e4a47863"
              >
-      <label for="_anim_radio3_4704610f61224dcea1fb8932bab0aa2c">Reflect</label>
+      <label for="_anim_radio3_f2d393c7403841f7acb166f1e4a47863">Reflect</label>
     </form>
   </div>
 </div>
@@ -228,9 +228,9 @@ input[type=range].anim-slider {
   /* Instantiate the Animation class. */
   /* The IDs given should match those used in the template above. */
   (function() {
-    var img_id = "_anim_img4704610f61224dcea1fb8932bab0aa2c";
-    var slider_id = "_anim_slider4704610f61224dcea1fb8932bab0aa2c";
-    var loop_select_id = "_anim_loop_select4704610f61224dcea1fb8932bab0aa2c";
+    var img_id = "_anim_imgf2d393c7403841f7acb166f1e4a47863";
+    var slider_id = "_anim_sliderf2d393c7403841f7acb166f1e4a47863";
+    var loop_select_id = "_anim_loop_selectf2d393c7403841f7acb166f1e4a47863";
     var frames = new Array(73);
     
   frames[0] = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA+gAAAMgCAYAAACwGEg9AAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90\
@@ -309537,7 +309537,7 @@ QgghhJAwgAKdEEIIIYQQQgjBP8//A7m5c+nLmHdVAAAAAElFTkSuQmCC\
     /* set a timeout to make sure all the above elements are created before
        the object is initialized. */
     setTimeout(function() {
-        anim4704610f61224dcea1fb8932bab0aa2c = new Animation(frames, img_id, slider_id, 200.0,
+        animf2d393c7403841f7acb166f1e4a47863 = new Animation(frames, img_id, slider_id, 200.0,
                                  loop_select_id);
     }, 0);
   })()
